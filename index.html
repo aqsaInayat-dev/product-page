@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce-Product Page</title>
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <h1>ShopeZone</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Product Section -->
+    <section id="products">
+      <h2>Featured Products</h2>
+      <article>
+        <h3>Stylish Sneakers</h3>
+        <!-- Product img -->
+        <figure>
+          <img src="assets/sneakers.jpg" alt="stylish sneakers"  width="150px" height="150px"/>
+          <figcaption>
+            Comfortable and trendy sneakers for everyday wear.
+          </figcaption>
+        </figure>
+        <!-- product details -->
+         <p><strong>Price: </strong>49.9$</p>
+         <p><strong>Description: </strong>These sneakers are perfect for casual outings, workouts, or running errands. Made with breathable material and a durable sole.</p>
+         <!-- Features -->
+             <ul>
+                <li>Available sizes: 6, 7, 8, 9, 10</li>
+                <li>Colors: Black, White, Grey</li>
+                <li>Material: Canvas & Rubber</li>
+            </ul>
+            <!-- Add to cart form -->
+             <form action="">
+                <label for="size">Choose size:</label>
+                <select name="size" id="size">
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+                <label for="quantity">Quantity:</label>
+               <input type="number"  id="quantity" name="quantity" value="1" min="1" >
+
+               <button type="submit">Add to Cart</button>
+             </form>
+      </article>
+      
+    </section>
+    <!-- About -->
+     <section id="about">
+        <h2>About ShopZone</h2>
+        <p>We provide high-quality products with fast delivery and excellent customer service. ShopZone is your one-stop online store for fashion and accessories.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:aqsainayat.it@gmail.com">aqsainayat.it@gmail.com</a></p>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+     <!-- Footer -->
+      <footer>
+        <p>&copy; 2026 ShopZone. All rights reserved.</p>
+      </footer>
+  </body>
+</html>
